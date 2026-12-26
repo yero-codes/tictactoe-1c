@@ -14,6 +14,7 @@
 
 ![Игровое поле](screenshot1.png)
 ![Ход игры](screenshot2.png)
+![Статистика и рамка](screenshot3.png)
 
 ## Как запустить
 
